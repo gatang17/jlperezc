@@ -46,11 +46,15 @@
         "link": "copyright.html"
       },
       "jctc": {
-        "label": "© Communication Arts Technology Program",
+        "label": "Photo: Jose Perez · © JCTC Communication Arts Technology Program · Shown with permission",
+        "link": ""
+      },
+      "jctc-lighting": {
+        "label": "Lighting: Jose Perez · © JCTC Communication Arts Technology Program · Shown with permission",
         "link": ""
       },
       "akg": {
-        "label": "© Andrew Kung Group",
+        "label": "© Andrew Kung Group · Shown with permission",
         "link": ""
       }
     }
@@ -131,7 +135,7 @@
       "hero": "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-01.webp",
       "images": [
         "images/events/halloween-2026/louisville-halloween-photoshoot-area-51-03.webp",
-        "images/events/holiday-2026/louisville-holiday-photoshoot-whimsical-02.webp"
+        "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-03.webp"
       ],
       "objective": "Plan, light, and shoot free seasonal photo events run entirely by students in Louisville.",
       "description": "Seasonal studio events at the JCTC Communication Arts Technology program: a Holiday photoshoot and a Halloween photoshoot. Jose designed the lighting for every set, led the camera team, directed participants, and edited on site in Capture One.",
