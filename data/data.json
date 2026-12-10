@@ -39,7 +39,21 @@
         "alt": "Portrait photograph with intentional composition and controlled lighting.",
         "category": "Portrait"
       }
-    ]
+    ],
+    "copyright": {
+      "jose": {
+        "label": "© Jose Perez · Usage restricted",
+        "link": "copyright.html"
+      },
+      "jctc": {
+        "label": "© Communication Arts Technology Program",
+        "link": ""
+      },
+      "akg": {
+        "label": "© Andrew Kung Group",
+        "link": ""
+      }
+    }
   },
   "generalGallery": {
     "order": [
@@ -124,14 +138,13 @@
       "use": "Events, community portraits, group photography",
       "technical": "Lighting diagrams · multi-set production · tethered capture · posing direction",
       "link": "studio-event-productions.html",
-      "credit": "© JCTC Communication Arts Technology Program"
+      "copyright": "jctc"
     },
     {
       "id": "akg-production-experience",
       "title": "Commercial Production Experience",
       "category": "Photo Team · Andrew Kung Group",
       "role": "Photographer & Photo Assistant (DIT · Grip)",
-      "credit": "© Andrew Kung Group",
       "hero": "images/experience/akg/nts-aviation-sunset-hangar-production.webp",
       "images": [
         "images/experience/akg/abm-tethered-capture-one-dit.webp",
@@ -141,7 +154,8 @@
       "description": "As part of the Andrew Kung Group team, Jose photographed social content and events for AKG clients such as Mercedes-Benz, Susan G. Komen, and Equip Exposition, and worked as DIT and grip on larger productions for clients like NTS Aviation and American Beverage Marketers.",
       "use": "Commercial shoots, brand social content, on-location production",
       "technical": "DIT with Capture One · grip · continuous and strobe lighting · event coverage",
-      "link": "akg-production-experience.html"
+      "link": "akg-production-experience.html",
+      "copyright": "akg"
     },
     {
       "id": "product-still-life",
@@ -157,7 +171,8 @@
       "description": "A series of controlled product studies built to make everyday objects feel deliberate, refined, and presentation-ready.",
       "use": "E-commerce, advertising, launch content",
       "technical": "Controlled lighting · reflective surfaces · detail retouching",
-      "link": "gallery.html?service=product"
+      "link": "gallery.html?service=product",
+      "copyright": "jose"
     },
     {
       "id": "beauty-campaign-concept",
@@ -173,7 +188,8 @@
       "description": "A concept-led series centered on rich texture, controlled highlights, and a polished beauty-advertising mood.",
       "use": "Brand storytelling, social content, campaign concepts",
       "technical": "Beauty lighting · product detail · color control",
-      "link": "gallery.html?service=campaign"
+      "link": "gallery.html?service=campaign",
+      "copyright": "jose"
     },
     {
       "id": "food-beverage-study",
@@ -189,7 +205,8 @@
       "description": "A visual study of ingredients, surfaces, and presentation with an emphasis on clarity and appetite appeal.",
       "use": "Menus, hospitality content, social campaigns",
       "technical": "Texture · color balance · still-life composition",
-      "link": "gallery.html?service=food"
+      "link": "gallery.html?service=food",
+      "copyright": "jose"
     },
     {
       "id": "editorial-portrait-study",
@@ -205,7 +222,8 @@
       "description": "An editorial portrait series using styling, texture, and directional light to create a stronger sense of character.",
       "use": "Editorial, personal branding, commercial portraiture",
       "technical": "Directional light · posing · texture",
-      "link": "gallery.html?service=fashion"
+      "link": "gallery.html?service=fashion",
+      "copyright": "jose"
     }
   ],
   "services": [

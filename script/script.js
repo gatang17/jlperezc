@@ -3,7 +3,8 @@ const portfolioState = {
   lightboxImages: [],
   lightboxIndex: 0,
   heroTimer: null,
-  scrollLockY: 0
+  scrollLockY: 0,
+  copyright: null
 };
 
 document.addEventListener("DOMContentLoaded", async () => {
@@ -41,6 +42,10 @@ function loadPortfolioData() {
           throw new Error(`Unable to load data/data.json (${response.status})`);
         }
         return response.json();
+      })
+      .then((data) => {
+        portfolioState.copyright = data?.site?.copyright || null;
+        return data;
       });
   }
 
@@ -193,7 +198,7 @@ function initFeaturedProjects(data) {
       className: "project-hero-button",
       imageClassName: "project-hero",
       eager: projectIndex === 0,
-      credit: project.credit || ""
+      copyright: project.copyright || "jose"
     });
 
     media.appendChild(heroButton);
@@ -210,7 +215,7 @@ function initFeaturedProjects(data) {
           group: `project-${project.id}`,
           className: "project-thumb-button",
           eager: false,
-          credit: project.credit || ""
+          copyright: project.copyright || "jose"
         }));
       });
 
@@ -237,13 +242,13 @@ function initFeaturedProjects(data) {
   });
 }
 
-function createLightboxButton({ src, alt, group, className, imageClassName = "", eager = false, credit = "" }) {
+function createLightboxButton({ src, alt, group, className, imageClassName = "", eager = false, copyright = "jose" }) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = className;
   button.dataset.lightboxSrc = src;
   button.dataset.lightboxGroup = group;
-  if (credit) button.dataset.lightboxCredit = credit;
+  button.dataset.copyright = copyright;
   button.setAttribute("aria-label", `Open ${alt}`);
 
   const img = document.createElement("img");
@@ -633,9 +638,11 @@ function initLightbox() {
     image.alt = item.alt || "Expanded photograph";
     const rights = overlay.querySelector(".lightbox-rights");
     if (rights) {
-      rights.textContent = item.credit || "© Jose Perez · Usage restricted";
-      if (item.credit) rights.removeAttribute("href");
-      else rights.setAttribute("href", "copyright.html");
+      const owners = portfolioState.copyright || {};
+      const owner = owners[item.copyright] || owners.jose || { label: "© Jose Perez · Usage restricted", link: "copyright.html" };
+      rights.textContent = owner.label;
+      if (owner.link) rights.setAttribute("href", owner.link);
+      else rights.removeAttribute("href");
     }
   };
 
@@ -652,7 +659,7 @@ function initLightbox() {
     portfolioState.lightboxImages = triggers.map((item) => ({
       src: item.dataset.lightboxSrc,
       alt: item.querySelector("img")?.alt || "Expanded photograph",
-      credit: item.dataset.lightboxCredit || ""
+      copyright: item.dataset.copyright || "jose"
     }));
 
     portfolioState.lightboxIndex = Math.max(0, triggers.indexOf(trigger));
