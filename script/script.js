@@ -220,6 +220,7 @@ function initFeaturedProjects(data) {
       });
 
       media.appendChild(relatedWrap);
+      placeVerticalThumbInNarrowSlot(relatedWrap);
     }
 
     const content = document.createElement("div");
@@ -239,6 +240,25 @@ function initFeaturedProjects(data) {
 
     row.append(media, content);
     container.appendChild(row);
+  });
+}
+
+// The first thumb takes 3/5 of the row and the second 2/5.
+// If the first photo is the more vertical one, flip the columns
+// so the vertical photo gets the narrow (taller-looking) slot.
+function placeVerticalThumbInNarrowSlot(wrap) {
+  const imgs = [...wrap.querySelectorAll("img")];
+  if (imgs.length < 2) return;
+  const ratios = imgs.map((img) => new Promise((resolve) => {
+    const read = () => resolve(img.naturalWidth / img.naturalHeight || 1);
+    if (img.complete && img.naturalWidth) read();
+    else {
+      img.addEventListener("load", read, { once: true });
+      img.addEventListener("error", () => resolve(1), { once: true });
+    }
+  }));
+  Promise.all(ratios).then(([first, second]) => {
+    wrap.classList.toggle("narrow-first", first < second);
   });
 }
 
