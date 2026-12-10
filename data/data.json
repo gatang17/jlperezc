@@ -111,7 +111,7 @@
   "projects": [
     {
       "id": "studio-event-productions",
-      "title": "Community Studio Photoshoots",
+      "title": "Studio Event Photoshoots",
       "category": "Event Production · JCTC Communication Arts Technology",
       "role": "Lead Photographer & Lighting Design",
       "hero": "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-01.webp",
@@ -119,7 +119,7 @@
         "images/events/holiday-2026/louisville-holiday-photoshoot-set-warm-home.webp",
         "images/events/holiday-2026/louisville-holiday-photoshoot-whimsical-02.webp"
       ],
-      "objective": "Plan, light, and shoot free community photo events run entirely by students in Louisville.",
+      "objective": "Plan, light, and shoot free seasonal photo events run entirely by students in Louisville.",
       "description": "Seasonal studio events at the JCTC Communication Arts Technology program. Jose designed the lighting for each set, led the camera team, directed participants, and edited on site in Capture One.",
       "use": "Events, community portraits, group photography",
       "technical": "Lighting diagrams · multi-set production · tethered capture · posing direction",
