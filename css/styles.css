@@ -1768,3 +1768,10 @@ body.lightbox-open {
   .case-grid { columns: 1; }
   .case-diagrams { grid-template-columns: 1fr; }
 }
+
+.case-diagram-single { max-width: 760px; margin: 14px 0 0; background: #141414; }
+.case-diagram-single img { width: 100%; height: auto; display: block; }
+.case-diagram-single figcaption { padding: 10px 12px 12px; color: rgba(255,255,255,0.62); font-size: 0.78rem; }
+.case-grid.case-grid-4 { columns: 4; }
+@media (max-width: 1024px) { .case-grid.case-grid-4 { columns: 2; } }
+@media (max-width: 768px) { .case-grid.case-grid-4 { columns: 1; } }
