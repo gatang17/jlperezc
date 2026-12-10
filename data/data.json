@@ -1,41 +1,41 @@
 {
   "site": {
     "hero": {
-      "fallbackImage": "images/product/0-20.jpg"
+      "fallbackImage": "images/product/0-20.webp"
     },
     "heroCarousel": {
       "count": 5,
       "candidateLimit": 18,
-      "selectionKey": "jlprezcHeroSelectionV3"
+      "selectionKey": "jlprezcHeroSelectionV4"
     },
     "selectedWork": [
       {
-        "src": "images/product/0-20.jpg",
+        "src": "images/product/0-20.webp",
         "alt": "Commercial product photograph with controlled lighting and a clean composition.",
         "category": "Product"
       },
       {
-        "src": "images/campaign/0-4.jpg",
+        "src": "images/campaign/0-4.webp",
         "alt": "Beauty campaign concept photograph with polished product-focused styling.",
         "category": "Brand Content"
       },
       {
-        "src": "images/food/0-7.jpg",
+        "src": "images/food/0-7.webp",
         "alt": "Food photograph emphasizing color, texture, and presentation.",
         "category": "Food & Beverage"
       },
       {
-        "src": "images/environmental/0-2.jpg",
+        "src": "images/environmental/0-2.webp",
         "alt": "Environmental photograph using architecture, light, and atmosphere.",
         "category": "Environmental"
       },
       {
-        "src": "images/fashion/0-5.jpg",
+        "src": "images/fashion/0-5.webp",
         "alt": "Editorial portrait photograph emphasizing styling, texture, and controlled light.",
         "category": "Commercial Portrait"
       },
       {
-        "src": "images/Portraits/0-11.jpg",
+        "src": "images/Portraits/0-11.webp",
         "alt": "Portrait photograph with intentional composition and controlled lighting.",
         "category": "Portrait"
       }
@@ -56,54 +56,54 @@
 
   "galleries": {
     "photography": {
-      "hero": "images/product/0-20.jpg",
+      "hero": "images/product/0-20.webp",
       "title": "Work Archive",
       "description": "A complete archive of product, beverage, brand content, portrait, food, environmental, and creative photography."
     },
     "product": {
-      "hero": "images/product/0-20.jpg",
+      "hero": "images/product/0-20.webp",
       "title": "Product Photography",
       "description": "Commercial product images focused on lighting, detail, texture, and clean presentation.",
       "src": "images/product",
       "count": 22
     },
     "portrait": {
-      "hero": "images/Portraits/0-11.jpg",
+      "hero": "images/Portraits/0-11.webp",
       "title": "Portrait Photography",
       "description": "Studio and natural-light portraits focused on expression, mood, and controlled composition.",
       "src": "images/Portraits",
       "count": 12
     },
     "campaign": {
-      "hero": "images/campaign/0-4.jpg",
+      "hero": "images/campaign/0-4.webp",
       "title": "Campaign Concepts",
       "description": "Concept-led brand imagery created to explore visual storytelling, product presentation, and campaign direction.",
       "src": "images/campaign",
       "count": 13
     },
     "creative": {
-      "hero": "images/creative/0-8.jpg",
+      "hero": "images/creative/0-8.webp",
       "title": "Creative Photography",
       "description": "Experimental and conceptual images using lighting, color, composition, and visual ideas.",
       "src": "images/creative",
       "count": 9
     },
     "food": {
-      "hero": "images/food/0-7.jpg",
+      "hero": "images/food/0-7.webp",
       "title": "Food & Beverage",
       "description": "Food and beverage images focused on texture, color, atmosphere, and presentation.",
       "src": "images/food",
       "count": 9
     },
     "environmental": {
-      "hero": "images/environmental/0-2.jpg",
+      "hero": "images/environmental/0-2.webp",
       "title": "Environmental & Architecture",
       "description": "Images built around place, architectural detail, light, reflections, and atmosphere.",
       "src": "images/environmental",
       "count": 6
     },
     "fashion": {
-      "hero": "images/fashion/0-5.jpg",
+      "hero": "images/fashion/0-5.webp",
       "title": "Fashion & Editorial Portraits",
       "description": "Editorial-style portraits focused on styling, texture, pose, mood, and visual identity.",
       "src": "images/fashion",
@@ -116,11 +116,11 @@
       "id": "product-still-life",
       "title": "Product Still Life Studies",
       "category": "Personal Project",
-      "hero": "images/product/0-20.jpg",
+      "hero": "images/product/0-20.webp",
       "images": [
-        "images/product/0-20.jpg",
-        "images/product/0-6.jpg",
-        "images/product/0-1.jpg"
+        "images/product/0-20.webp",
+        "images/product/0-6.webp",
+        "images/product/0-1.webp"
       ],
       "objective": "Create polished product imagery where light, texture, and shape carry the visual message.",
       "description": "A series of controlled product studies built to make everyday objects feel deliberate, refined, and presentation-ready.",
@@ -132,11 +132,11 @@
       "id": "beauty-campaign-concept",
       "title": "Beauty Campaign Concept",
       "category": "Campaign Concept",
-      "hero": "images/campaign/0-4.jpg",
+      "hero": "images/campaign/0-4.webp",
       "images": [
-        "images/campaign/0-4.jpg",
-        "images/campaign/0-2.jpg",
-        "images/campaign/0-7.jpg"
+        "images/campaign/0-4.webp",
+        "images/campaign/0-2.webp",
+        "images/campaign/0-7.webp"
       ],
       "objective": "Explore a cohesive beauty-focused visual direction across product and campaign imagery.",
       "description": "A concept-led series centered on rich texture, controlled highlights, and a polished beauty-advertising mood.",
@@ -148,11 +148,11 @@
       "id": "food-beverage-study",
       "title": "Food & Beverage Study",
       "category": "Personal Project",
-      "hero": "images/food/0-7.jpg",
+      "hero": "images/food/0-7.webp",
       "images": [
-        "images/food/0-7.jpg",
-        "images/food/0-2.jpg",
-        "images/food/0-4.jpg"
+        "images/food/0-7.webp",
+        "images/food/0-2.webp",
+        "images/food/0-4.webp"
       ],
       "objective": "Use color, texture, and controlled composition to make food and beverage imagery feel immediate and tactile.",
       "description": "A visual study of ingredients, surfaces, and presentation with an emphasis on clarity and appetite appeal.",
@@ -164,11 +164,11 @@
       "id": "editorial-portrait-study",
       "title": "Editorial Portrait Study",
       "category": "Personal Project",
-      "hero": "images/fashion/0-5.jpg",
+      "hero": "images/fashion/0-5.webp",
       "images": [
-        "images/fashion/0-5.jpg",
-        "images/fashion/0-6.jpg",
-        "images/fashion/0-10.jpg"
+        "images/fashion/0-5.webp",
+        "images/fashion/0-6.webp",
+        "images/fashion/0-10.webp"
       ],
       "objective": "Build portraits with a clear visual mood while keeping lighting and composition controlled.",
       "description": "An editorial portrait series using styling, texture, and directional light to create a stronger sense of character.",

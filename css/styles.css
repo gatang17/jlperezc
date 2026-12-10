@@ -249,7 +249,7 @@ body.lightbox-open {
   z-index: -2;
   overflow: hidden;
   background-color: #111;
-  background-image: url("../images/product/0-20.jpg");
+  background-image: url("../images/product/0-20.webp");
   background-size: cover;
   background-position: center;
 }

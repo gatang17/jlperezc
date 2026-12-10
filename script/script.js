@@ -52,7 +52,7 @@ function buildGalleryImages(gallery) {
 
   return Array.from(
     { length: gallery.count },
-    (_, index) => `${gallery.src}/0-${index + 1}.jpg`
+    (_, index) => `${gallery.src}/0-${index + 1}.webp`
   );
 }
 
