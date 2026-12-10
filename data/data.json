@@ -88,7 +88,7 @@
       "title": "Portrait Photography",
       "description": "Studio and natural-light portraits focused on expression, mood, and controlled composition.",
       "src": "images/Portraits",
-      "count": 14
+      "count": 12
     },
     "campaign": {
       "hero": "images/campaign/0-4.webp",
@@ -123,7 +123,7 @@
       "title": "Fashion & Editorial Portraits",
       "description": "Editorial-style portraits focused on styling, texture, pose, mood, and visual identity.",
       "src": "images/fashion",
-      "count": 13
+      "count": 15
     }
   },
   "projects": [
