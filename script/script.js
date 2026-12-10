@@ -192,7 +192,8 @@ function initFeaturedProjects(data) {
       group: `project-${project.id}`,
       className: "project-hero-button",
       imageClassName: "project-hero",
-      eager: projectIndex === 0
+      eager: projectIndex === 0,
+      credit: project.credit || ""
     });
 
     media.appendChild(heroButton);
@@ -208,7 +209,8 @@ function initFeaturedProjects(data) {
           alt: `${project.title} related image ${index + 1}`,
           group: `project-${project.id}`,
           className: "project-thumb-button",
-          eager: false
+          eager: false,
+          credit: project.credit || ""
         }));
       });
 
@@ -222,9 +224,12 @@ function initFeaturedProjects(data) {
       <h3>${escapeHTML(project.title || "Untitled Project")}</h3>
       <p class="project-objective">${escapeHTML(project.objective || "")}</p>
       <p class="project-description">${escapeHTML(project.description || "")}</p>
-      <p class="project-meta"><strong>Best suited for:</strong> ${escapeHTML(project.use || "")}</p>
-      <p class="project-meta"><strong>Visual approach:</strong> ${escapeHTML(project.technical || "")}</p>
-      <a class="text-link project-link" href="${escapeAttribute(project.link || "gallery.html?service=photography")}">View project <span aria-hidden="true">→</span></a>
+      ${project.role
+        ? `<p class="project-meta"><strong>Role:</strong> ${escapeHTML(project.role)}</p>
+      <p class="project-meta"><strong>Skills:</strong> ${escapeHTML(project.technical || "")}</p>`
+        : `<p class="project-meta"><strong>Best suited for:</strong> ${escapeHTML(project.use || "")}</p>
+      <p class="project-meta"><strong>Visual approach:</strong> ${escapeHTML(project.technical || "")}</p>`}
+      <a class="text-link project-link" href="${escapeAttribute(project.link || "gallery.html?service=photography")}">${project.role ? "View case study" : "View project"} <span aria-hidden="true">→</span></a>
     `;
 
     row.append(media, content);
@@ -232,12 +237,13 @@ function initFeaturedProjects(data) {
   });
 }
 
-function createLightboxButton({ src, alt, group, className, imageClassName = "", eager = false }) {
+function createLightboxButton({ src, alt, group, className, imageClassName = "", eager = false, credit = "" }) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = className;
   button.dataset.lightboxSrc = src;
   button.dataset.lightboxGroup = group;
+  if (credit) button.dataset.lightboxCredit = credit;
   button.setAttribute("aria-label", `Open ${alt}`);
 
   const img = document.createElement("img");
@@ -625,6 +631,8 @@ function initLightbox() {
     const item = portfolioState.lightboxImages[normalizedIndex];
     image.src = item.src;
     image.alt = item.alt || "Expanded photograph";
+    const rights = overlay.querySelector(".lightbox-rights");
+    if (rights) rights.textContent = item.credit || "© Jose Perez · Usage restricted";
   };
 
   document.addEventListener("click", (event) => {
@@ -639,7 +647,8 @@ function initLightbox() {
 
     portfolioState.lightboxImages = triggers.map((item) => ({
       src: item.dataset.lightboxSrc,
-      alt: item.querySelector("img")?.alt || "Expanded photograph"
+      alt: item.querySelector("img")?.alt || "Expanded photograph",
+      credit: item.dataset.lightboxCredit || ""
     }));
 
     portfolioState.lightboxIndex = Math.max(0, triggers.indexOf(trigger));

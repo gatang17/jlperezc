@@ -41,7 +41,6 @@
       }
     ]
   },
-
   "generalGallery": {
     "order": [
       "product",
@@ -53,7 +52,6 @@
       "creative"
     ]
   },
-
   "galleries": {
     "photography": {
       "hero": "images/product/0-20.webp",
@@ -110,8 +108,40 @@
       "count": 13
     }
   },
-
   "projects": [
+    {
+      "id": "studio-event-productions",
+      "title": "Community Studio Photoshoots",
+      "category": "Event Production · JCTC Communication Arts Technology",
+      "role": "Lead Photographer & Lighting Design",
+      "hero": "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-01.webp",
+      "images": [
+        "images/events/holiday-2026/louisville-holiday-photoshoot-set-warm-home.webp",
+        "images/events/holiday-2026/louisville-holiday-photoshoot-whimsical-02.webp"
+      ],
+      "objective": "Plan, light, and shoot free community photo events run entirely by students in Louisville.",
+      "description": "Seasonal studio events at the JCTC Communication Arts Technology program. Jose designed the lighting for each set, led the camera team, directed participants, and edited on site in Capture One.",
+      "use": "Events, community portraits, group photography",
+      "technical": "Lighting diagrams · multi-set production · tethered capture · posing direction",
+      "link": "studio-event-productions.html"
+    },
+    {
+      "id": "akg-production-experience",
+      "title": "Commercial Production Experience",
+      "category": "Photo Team · Andrew Kung Group",
+      "role": "Photographer & Photo Assistant (DIT · Grip)",
+      "credit": "Behind the scenes: Andrew Kung Group",
+      "hero": "images/experience/akg/nts-aviation-sunset-hangar-production.webp",
+      "images": [
+        "images/experience/akg/abm-tethered-capture-one-dit.webp",
+        "images/experience/akg/mercedes-benz-amg-sl-social-shoot-bts.webp"
+      ],
+      "objective": "Work inside a professional Louisville photo and video team on commercial shoots, events, and branded social content.",
+      "description": "As part of the Andrew Kung Group team, Jose photographed social content and events for AKG clients such as Mercedes-Benz, Susan G. Komen, and Equip Exposition, and worked as DIT and grip on larger productions for clients like NTS Aviation and American Beverage Marketers.",
+      "use": "Commercial shoots, brand social content, on-location production",
+      "technical": "DIT with Capture One · grip · continuous and strobe lighting · event coverage",
+      "link": "akg-production-experience.html"
+    },
     {
       "id": "product-still-life",
       "title": "Product Still Life Studies",
@@ -177,7 +207,6 @@
       "link": "gallery.html?service=fashion"
     }
   ],
-
   "services": [
     {
       "id": "product",
@@ -200,7 +229,6 @@
       "description": "Portraits shaped around the person, role, or brand—from simple professional images to more editorial direction."
     }
   ],
-
   "process": [
     {
       "title": "Share the idea",
@@ -219,34 +247,32 @@
       "description": "Final edited images are prepared for the intended use and delivered as agreed."
     }
   ],
-
- "testimonials": [
-  {
-    "quote": "Working with Jose has always been an experience where I not only get the result I’m looking for, but usually end up learning something along the way. He is patient, understands what is being asked, and takes the time to find the best way to achieve it.",
-    "name": "JJ",
-    "company": "Handyman DMD",
-    "published": true
-  },
-  {
-    "quote": "Jose is very detail-oriented and takes his work seriously. He pays attention to the small things, from the lighting to the composition, and that level of care really shows in the final images.",
-    "name": "Gretel",
-    "company": "GATANG Designs",
-    "published": true
-  },
-  {
-    "quote": "From the first time we spoke with Jose, we had the feeling the experience was going to go well. He is patient, approachable, and easy to communicate with, which makes it comfortable to share ideas and be honest about what you want.",
-    "name": "Nancy & Family",
-    "company": "Portrait Client",
-    "published": true
-  },
-  {
-    "quote": "Add a verified testimonial here about the final delivery, professionalism, or how the images supported the project.",
-    "name": "Client Name",
-    "company": "Company or Role",
-    "published": false
-  }
-],
-
+  "testimonials": [
+    {
+      "quote": "Working with Jose has always been an experience where I not only get the result I’m looking for, but usually end up learning something along the way. He is patient, understands what is being asked, and takes the time to find the best way to achieve it.",
+      "name": "JJ",
+      "company": "Handyman DMD",
+      "published": true
+    },
+    {
+      "quote": "Jose is very detail-oriented and takes his work seriously. He pays attention to the small things, from the lighting to the composition, and that level of care really shows in the final images.",
+      "name": "Gretel",
+      "company": "GATANG Designs",
+      "published": true
+    },
+    {
+      "quote": "From the first time we spoke with Jose, we had the feeling the experience was going to go well. He is patient, approachable, and easy to communicate with, which makes it comfortable to share ideas and be honest about what you want.",
+      "name": "Nancy & Family",
+      "company": "Portrait Client",
+      "published": true
+    },
+    {
+      "quote": "Add a verified testimonial here about the final delivery, professionalism, or how the images supported the project.",
+      "name": "Client Name",
+      "company": "Company or Role",
+      "published": false
+    }
+  ],
   "about": {
     "lead": "I’m a Louisville-based commercial photographer focused on product, beverage, brand content, and portrait imagery.",
     "body": "My approach starts with controlled lighting and strong composition, then pushes toward images with character and visual intention. The goal is not simply to document a product or person, but to create photographs that help the subject feel considered, polished, and ready to compete for attention.",
