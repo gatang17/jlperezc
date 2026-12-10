@@ -632,7 +632,11 @@ function initLightbox() {
     image.src = item.src;
     image.alt = item.alt || "Expanded photograph";
     const rights = overlay.querySelector(".lightbox-rights");
-    if (rights) rights.textContent = item.credit || "© Jose Perez · Usage restricted";
+    if (rights) {
+      rights.textContent = item.credit || "© Jose Perez · Usage restricted";
+      if (item.credit) rights.removeAttribute("href");
+      else rights.setAttribute("href", "copyright.html");
+    }
   };
 
   document.addEventListener("click", (event) => {

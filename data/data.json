@@ -123,14 +123,15 @@
       "description": "Seasonal studio events at the JCTC Communication Arts Technology program: a Holiday photoshoot and a Halloween photoshoot. Jose designed the lighting for every set, led the camera team, directed participants, and edited on site in Capture One.",
       "use": "Events, community portraits, group photography",
       "technical": "Lighting diagrams · multi-set production · tethered capture · posing direction",
-      "link": "studio-event-productions.html"
+      "link": "studio-event-productions.html",
+      "credit": "© JCTC Communication Arts Technology Program"
     },
     {
       "id": "akg-production-experience",
       "title": "Commercial Production Experience",
       "category": "Photo Team · Andrew Kung Group",
       "role": "Photographer & Photo Assistant (DIT · Grip)",
-      "credit": "Behind the scenes: Andrew Kung Group",
+      "credit": "© Andrew Kung Group",
       "hero": "images/experience/akg/nts-aviation-sunset-hangar-production.webp",
       "images": [
         "images/experience/akg/abm-tethered-capture-one-dit.webp",
