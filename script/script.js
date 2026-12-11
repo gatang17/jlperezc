@@ -191,14 +191,15 @@ function initFeaturedProjects(data) {
     const media = document.createElement("div");
     media.className = "project-media";
 
-    const heroButton = createLightboxButton({
+    // Clicking a project image opens the project page, not the lightbox.
+    const projectHref = project.link || "gallery.html?service=photography";
+    const heroButton = createProjectImageLink({
+      href: projectHref,
       src: project.hero,
       alt: `${project.title} featured image`,
-      group: `project-${project.id}`,
       className: "project-hero-button",
       imageClassName: "project-hero",
-      eager: projectIndex === 0,
-      copyright: project.copyright || "jose"
+      eager: projectIndex === 0
     });
 
     media.appendChild(heroButton);
@@ -209,13 +210,12 @@ function initFeaturedProjects(data) {
       relatedWrap.className = "project-related";
 
       related.forEach((src, index) => {
-        relatedWrap.appendChild(createLightboxButton({
+        relatedWrap.appendChild(createProjectImageLink({
+          href: projectHref,
           src,
           alt: `${project.title} related image ${index + 1}`,
-          group: `project-${project.id}`,
           className: "project-thumb-button",
-          eager: false,
-          copyright: project.copyright || "jose"
+          eager: false
         }));
       });
 
@@ -260,6 +260,25 @@ function placeVerticalThumbInNarrowSlot(wrap) {
   Promise.all(ratios).then(([first, second]) => {
     wrap.classList.toggle("narrow-first", first < second);
   });
+}
+
+function createProjectImageLink({ href, src, alt, className, imageClassName = "", eager = false }) {
+  const link = document.createElement("a");
+  link.href = href;
+  link.className = className;
+  link.setAttribute("aria-label", `View project: ${alt.replace(/ (featured|related) image.*$/, "")}`);
+
+  const img = document.createElement("img");
+  img.src = src;
+  img.alt = alt;
+  img.loading = eager ? "eager" : "lazy";
+  img.decoding = "async";
+  img.draggable = false;
+  img.classList.add("protected-photo");
+  if (imageClassName) img.classList.add(imageClassName);
+
+  link.append(img);
+  return link;
 }
 
 function createLightboxButton({ src, alt, group, className, imageClassName = "", eager = false, copyright = "jose" }) {
