@@ -1800,18 +1800,15 @@ body.lightbox-open {
 @media (max-width: 1024px) { .case-grid.case-grid-4 { columns: 2; } }
 @media (max-width: 768px) { .case-grid.case-grid-4 { columns: 1; } }
 
-/* Award note inside the lightbox, under the rights line */
+/* Award note on the bottom edge of the open photo (positioned by JS) */
 .lightbox-award {
   position: absolute;
-  left: 50%;
-  bottom: 0.2rem;
   transform: translateX(-50%);
   z-index: 10;
   width: max-content;
-  max-width: calc(100% - 8rem);
   margin: 0;
-  padding: 0.2rem 0.6rem;
-  background: rgba(0, 0, 0, 0.28);
+  padding: 0.3rem 0.7rem;
+  background: rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(4px);
   color: #e2b866;
   font-size: 0.7rem;

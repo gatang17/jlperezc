@@ -668,6 +668,22 @@ function initLightbox() {
     if (lastFocusedElement instanceof HTMLElement) lastFocusedElement.focus();
   };
 
+  // Keep the award note sitting on the bottom edge of the photo itself.
+  const placeAwardOnImage = () => {
+    const award = overlay.querySelector(".lightbox-award");
+    if (!award || award.hidden) return;
+    const place = () => {
+      const img = image.getBoundingClientRect();
+      const box = overlay.getBoundingClientRect();
+      award.style.left = `${img.left - box.left + img.width / 2}px`;
+      award.style.top = `${img.bottom - box.top - award.offsetHeight - 12}px`;
+      award.style.maxWidth = `${Math.max(img.width - 24, 160)}px`;
+    };
+    if (image.complete && image.naturalWidth) place();
+    else image.addEventListener("load", place, { once: true });
+  };
+  window.addEventListener("resize", placeAwardOnImage);
+
   const showImage = (index) => {
     if (!portfolioState.lightboxImages.length) return;
     const normalizedIndex = (index + portfolioState.lightboxImages.length) % portfolioState.lightboxImages.length;
@@ -694,6 +710,7 @@ function initLightbox() {
     const awardText = (portfolioState.awards || {})[item.src];
     award.textContent = awardText ? `🏆 ${awardText}` : "";
     award.hidden = !awardText;
+    if (awardText) placeAwardOnImage();
   };
 
   document.addEventListener("click", (event) => {
