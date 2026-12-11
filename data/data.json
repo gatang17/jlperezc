@@ -40,10 +40,10 @@
         "link": "gallery.html?service=portrait"
       },
       {
-        "src": "images/environmental/0-2.webp",
-        "alt": "Environmental photograph using architecture, light, and atmosphere.",
-        "category": "Environmental",
-        "link": "gallery.html?service=environmental"
+        "src": "images/product/0-23.webp",
+        "alt": "Macro product photograph of a skeleton automatic watch dial, showing the movement, polished hands and steel case.",
+        "category": "Product Detail",
+        "link": "gallery.html?service=product"
       }
     ],
     "copyright": {
@@ -93,7 +93,7 @@
       "title": "Product Photography",
       "description": "Commercial product images focused on lighting, detail, texture, and clean presentation.",
       "src": "images/product",
-      "count": 22
+      "count": 23
     },
     "portrait": {
       "hero": "images/Portraits/0-11.webp",
