@@ -128,23 +128,6 @@
   },
   "projects": [
     {
-      "id": "studio-event-productions",
-      "title": "Studio Event Photoshoots",
-      "category": "Event Production · JCTC Communication Arts Technology",
-      "role": "Lead Photographer & Lighting Design",
-      "hero": "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-01.webp",
-      "images": [
-        "images/events/halloween-2026/louisville-halloween-photoshoot-area-51-03.webp",
-        "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-03.webp"
-      ],
-      "objective": "Plan, light, and shoot free seasonal photo events run entirely by students in Louisville.",
-      "description": "Seasonal studio events at the JCTC Communication Arts Technology program: a Holiday photoshoot and a Halloween photoshoot. I designed the lighting for every set, led the camera team, directed participants, and edited on site in Capture One.",
-      "use": "Events, community portraits, group photography",
-      "technical": "Lighting diagrams · multi-set production · tethered capture · posing direction",
-      "link": "studio-event-productions.html",
-      "copyright": "jctc"
-    },
-    {
       "id": "akg-production-experience",
       "title": "Commercial Production Experience",
       "category": "Photo Team · Andrew Kung Group",
@@ -179,23 +162,6 @@
       "copyright": "jose"
     },
     {
-      "id": "beauty-campaign-concept",
-      "title": "Beauty Campaign Concept",
-      "category": "Campaign Concept",
-      "hero": "images/campaign/0-4.webp",
-      "images": [
-        "images/campaign/0-4.webp",
-        "images/campaign/0-2.webp",
-        "images/campaign/0-7.webp"
-      ],
-      "objective": "Explore a cohesive beauty-focused visual direction across product and campaign imagery.",
-      "description": "A concept-led series centered on rich texture, controlled highlights, and a polished beauty-advertising mood.",
-      "use": "Brand storytelling, social content, campaign concepts",
-      "technical": "Beauty lighting · product detail · color control",
-      "link": "gallery.html?service=campaign",
-      "copyright": "jose"
-    },
-    {
       "id": "food-beverage-study",
       "title": "Food & Beverage Study",
       "category": "Personal Project",
@@ -210,6 +176,23 @@
       "use": "Menus, hospitality content, social campaigns",
       "technical": "Texture · color balance · still-life composition",
       "link": "gallery.html?service=food",
+      "copyright": "jose"
+    },
+    {
+      "id": "beauty-campaign-concept",
+      "title": "Beauty Campaign Concept",
+      "category": "Campaign Concept",
+      "hero": "images/campaign/0-4.webp",
+      "images": [
+        "images/campaign/0-4.webp",
+        "images/campaign/0-2.webp",
+        "images/campaign/0-7.webp"
+      ],
+      "objective": "Explore a cohesive beauty-focused visual direction across product and campaign imagery.",
+      "description": "A concept-led series centered on rich texture, controlled highlights, and a polished beauty-advertising mood.",
+      "use": "Brand storytelling, social content, campaign concepts",
+      "technical": "Beauty lighting · product detail · color control",
+      "link": "gallery.html?service=campaign",
       "copyright": "jose"
     },
     {
@@ -228,6 +211,23 @@
       "technical": "Directional light · posing · texture",
       "link": "gallery.html?service=fashion",
       "copyright": "jose"
+    },
+    {
+      "id": "studio-event-productions",
+      "title": "Studio Event Photoshoots",
+      "category": "Event Production · JCTC Communication Arts Technology",
+      "role": "Lead Photographer & Lighting Design",
+      "hero": "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-01.webp",
+      "images": [
+        "images/events/halloween-2026/louisville-halloween-photoshoot-area-51-03.webp",
+        "images/events/holiday-2026/louisville-holiday-photoshoot-jctc-03.webp"
+      ],
+      "objective": "Plan, light, and shoot free seasonal photo events run entirely by students in Louisville.",
+      "description": "Seasonal studio events at the JCTC Communication Arts Technology program: a Holiday photoshoot and a Halloween photoshoot. I designed the lighting for every set, led the camera team, directed participants, and edited on site in Capture One.",
+      "use": "Events, community portraits, group photography",
+      "technical": "Lighting diagrams · multi-set production · tethered capture · posing direction",
+      "link": "studio-event-productions.html",
+      "copyright": "jctc"
     }
   ],
   "services": [
