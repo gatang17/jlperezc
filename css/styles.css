@@ -1800,21 +1800,47 @@ body.lightbox-open {
 @media (max-width: 1024px) { .case-grid.case-grid-4 { columns: 2; } }
 @media (max-width: 768px) { .case-grid.case-grid-4 { columns: 1; } }
 
-/* Award note on the bottom edge of the open photo (positioned by JS) */
+/* Award distinction on the bottom edge of the open photo (positioned by JS) */
 .lightbox-award {
   position: absolute;
   transform: translateX(-50%);
   z-index: 10;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
   margin: 0;
-  padding: 0.55rem 1rem;
-  background: rgba(0, 0, 0, 0.45);
+  padding: 0.75rem 1rem 0.8rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.38));
   backdrop-filter: blur(4px);
-  color: #e2b866;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.03em;
+  border-top: 1px solid rgba(226, 184, 102, 0.55);
   text-align: center;
+}
+
+.lightbox-award-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #e2b866;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.lightbox-award-title::before,
+.lightbox-award-title::after {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: #bd8c38;
+}
+
+.lightbox-award-detail {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
 }
 
 .lightbox-award[hidden] {

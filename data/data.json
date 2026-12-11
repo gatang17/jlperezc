@@ -65,7 +65,10 @@
       }
     },
     "awards": {
-      "images/product/0-20.webp": "Gold ADDY · Louisville American Advertising Awards · Silver ADDY at District · Advanced to National"
+      "images/product/0-20.webp": {
+        "title": "Gold ADDY Award · 2026",
+        "detail": "Louisville American Advertising Awards · Silver ADDY at District · Advanced to National"
+      }
     }
   },
   "generalGallery": {

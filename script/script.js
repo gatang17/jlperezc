@@ -707,10 +707,22 @@ function initLightbox() {
       award.className = "lightbox-award";
       overlay.append(award);
     }
-    const awardText = (portfolioState.awards || {})[item.src];
-    award.textContent = awardText ? `🏆 ${awardText}` : "";
-    award.hidden = !awardText;
-    if (awardText) placeAwardOnImage();
+    const awardInfo = (portfolioState.awards || {})[item.src];
+    award.replaceChildren();
+    if (awardInfo) {
+      const title = document.createElement("span");
+      title.className = "lightbox-award-title";
+      title.textContent = awardInfo.title || awardInfo;
+      award.append(title);
+      if (awardInfo.detail) {
+        const detail = document.createElement("span");
+        detail.className = "lightbox-award-detail";
+        detail.textContent = awardInfo.detail;
+        award.append(detail);
+      }
+    }
+    award.hidden = !awardInfo;
+    if (awardInfo) placeAwardOnImage();
   };
 
   document.addEventListener("click", (event) => {
