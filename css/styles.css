@@ -1496,7 +1496,8 @@ body.lightbox-open {
     line-height: 1.2;
     color: rgba(255, 255, 255, 0.78);
   
-    background: rgba(0, 0, 0, 0.55);
+    background: rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(4px);
     text-decoration: none;
   
     white-space: nowrap;
@@ -1799,22 +1800,23 @@ body.lightbox-open {
 @media (max-width: 1024px) { .case-grid.case-grid-4 { columns: 2; } }
 @media (max-width: 768px) { .case-grid.case-grid-4 { columns: 1; } }
 
-/* Award note inside the lightbox */
+/* Award note inside the lightbox, under the rights line */
 .lightbox-award {
   position: absolute;
   left: 50%;
-  top: 1.25rem;
+  bottom: 0.2rem;
   transform: translateX(-50%);
   z-index: 10;
+  width: max-content;
   max-width: calc(100% - 8rem);
   margin: 0;
-  padding: 0.45rem 0.8rem;
-  border: 1px solid #bd8c38;
-  background: rgba(0, 0, 0, 0.72);
+  padding: 0.2rem 0.6rem;
+  background: rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(4px);
   color: #e2b866;
-  font-size: 0.74rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-align: center;
 }
 
