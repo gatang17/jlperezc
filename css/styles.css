@@ -542,6 +542,14 @@ body.lightbox-open {
   border-bottom: 1px solid var(--line-dark);
 }
 
+/* Even rows swap sides; swap the column widths too so the images
+   keep the wide column instead of shrinking into the narrow one. */
+@media (min-width: 1025px) {
+  .project-row:nth-child(even) {
+    grid-template-columns: minmax(320px, 0.75fr) minmax(0, 1.25fr);
+  }
+}
+
 .project-row:nth-child(even) .project-media {
   order: 2;
 }
