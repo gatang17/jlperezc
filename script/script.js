@@ -169,6 +169,12 @@ function initSelectedWork(data) {
     label.textContent = item.category || "Selected Work";
 
     button.append(img,label);
+    if (item.award) {
+      const award = document.createElement("span");
+      award.className = "selected-work-award";
+      award.textContent = item.award;
+      button.append(award);
+    }
     grid.appendChild(button);
   });
 }
@@ -229,6 +235,7 @@ function initFeaturedProjects(data) {
       <h3>${escapeHTML(project.title || "Untitled Project")}</h3>
       <p class="project-objective">${escapeHTML(project.objective || "")}</p>
       <p class="project-description">${escapeHTML(project.description || "")}</p>
+      ${project.award ? `<p class="project-meta project-award"><strong>Award:</strong> ${escapeHTML(project.award)}</p>` : ""}
       ${project.role
         ? `<p class="project-meta"><strong>Role:</strong> ${escapeHTML(project.role)}</p>
       <p class="project-meta"><strong>Skills:</strong> ${escapeHTML(project.technical || "")}</p>`

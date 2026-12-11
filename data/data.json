@@ -11,9 +11,10 @@
     "selectedWork": [
       {
         "src": "images/product/0-20.webp",
-        "alt": "Commercial product photograph with controlled lighting and a clean composition.",
+        "alt": "Award-winning Four Roses Single Barrel bourbon product photograph with warm, controlled lighting.",
         "category": "Product",
-        "link": "gallery.html?service=product"
+        "link": "gallery.html?service=product",
+        "award": "Gold ADDY · Louisville"
       },
       {
         "src": "images/food/0-7.webp",
@@ -165,7 +166,8 @@
       "use": "E-commerce, advertising, launch content",
       "technical": "Controlled lighting · reflective surfaces · detail retouching",
       "link": "gallery.html?service=product",
-      "copyright": "jose"
+      "copyright": "jose",
+      "award": "The Four Roses image won a Gold ADDY at the Louisville American Advertising Awards and a Silver ADDY at District, and advanced to the national competition."
     },
     {
       "id": "food-beverage-study",
@@ -307,6 +309,7 @@
     "body": "My approach starts with controlled lighting and strong composition, then pushes toward images with character and visual intention. The goal is not simply to document a product or person, but to create photographs that help the subject feel considered, polished, and ready to compete for attention.",
     "highlights": [
       "Louisville, Kentucky",
+      "Gold ADDY Award winner · Louisville",
       "Product · Beverage · Brand Content · Portraits",
       "Lighting, composition, and visual direction"
     ]

@@ -524,6 +524,21 @@ body.lightbox-open {
   letter-spacing: 0.06em;
 }
 
+.selected-work-award {
+  position: absolute;
+  left: 14px;
+  top: 12px;
+  display: inline-block;
+  background: rgba(0, 0, 0, 0.82);
+  border: 1px solid #bd8c38;
+  color: #e2b866;
+  padding: 5px 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
 /* =========================
    FEATURED PROJECTS
 ========================= */
