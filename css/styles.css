@@ -524,21 +524,6 @@ body.lightbox-open {
   letter-spacing: 0.06em;
 }
 
-.selected-work-award {
-  position: absolute;
-  left: 14px;
-  top: 12px;
-  display: inline-block;
-  background: rgba(0, 0, 0, 0.82);
-  border: 1px solid #bd8c38;
-  color: #e2b866;
-  padding: 5px 8px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-
 /* =========================
    FEATURED PROJECTS
 ========================= */
@@ -1813,3 +1798,26 @@ body.lightbox-open {
 .case-grid.case-grid-4 { columns: 4; }
 @media (max-width: 1024px) { .case-grid.case-grid-4 { columns: 2; } }
 @media (max-width: 768px) { .case-grid.case-grid-4 { columns: 1; } }
+
+/* Award note inside the lightbox */
+.lightbox-award {
+  position: absolute;
+  left: 50%;
+  top: 1.25rem;
+  transform: translateX(-50%);
+  z-index: 10;
+  max-width: calc(100% - 8rem);
+  margin: 0;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid #bd8c38;
+  background: rgba(0, 0, 0, 0.72);
+  color: #e2b866;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.lightbox-award[hidden] {
+  display: none;
+}

@@ -45,6 +45,7 @@ function loadPortfolioData() {
       })
       .then((data) => {
         portfolioState.copyright = data?.site?.copyright || null;
+        portfolioState.awards = data?.site?.awards || {};
         return data;
       });
   }
@@ -169,12 +170,6 @@ function initSelectedWork(data) {
     label.textContent = item.category || "Selected Work";
 
     button.append(img,label);
-    if (item.award) {
-      const award = document.createElement("span");
-      award.className = "selected-work-award";
-      award.textContent = item.award;
-      button.append(award);
-    }
     grid.appendChild(button);
   });
 }
@@ -235,7 +230,6 @@ function initFeaturedProjects(data) {
       <h3>${escapeHTML(project.title || "Untitled Project")}</h3>
       <p class="project-objective">${escapeHTML(project.objective || "")}</p>
       <p class="project-description">${escapeHTML(project.description || "")}</p>
-      ${project.award ? `<p class="project-meta project-award"><strong>Award:</strong> ${escapeHTML(project.award)}</p>` : ""}
       ${project.role
         ? `<p class="project-meta"><strong>Role:</strong> ${escapeHTML(project.role)}</p>
       <p class="project-meta"><strong>Skills:</strong> ${escapeHTML(project.technical || "")}</p>`
@@ -689,6 +683,17 @@ function initLightbox() {
       if (owner.link) rights.setAttribute("href", owner.link);
       else rights.removeAttribute("href");
     }
+
+    // Award note, shown only while that specific photo is open.
+    let award = overlay.querySelector(".lightbox-award");
+    if (!award) {
+      award = document.createElement("p");
+      award.className = "lightbox-award";
+      overlay.append(award);
+    }
+    const awardText = (portfolioState.awards || {})[item.src];
+    award.textContent = awardText ? `🏆 ${awardText}` : "";
+    award.hidden = !awardText;
   };
 
   document.addEventListener("click", (event) => {
