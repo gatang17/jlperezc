@@ -12,32 +12,38 @@
       {
         "src": "images/product/0-20.webp",
         "alt": "Commercial product photograph with controlled lighting and a clean composition.",
-        "category": "Product"
-      },
-      {
-        "src": "images/campaign/0-4.webp",
-        "alt": "Beauty campaign concept photograph with polished product-focused styling.",
-        "category": "Brand Content"
+        "category": "Product",
+        "link": "gallery.html?service=product"
       },
       {
         "src": "images/food/0-7.webp",
         "alt": "Food photograph emphasizing color, texture, and presentation.",
-        "category": "Food & Beverage"
+        "category": "Food & Beverage",
+        "link": "gallery.html?service=food"
       },
       {
-        "src": "images/environmental/0-2.webp",
-        "alt": "Environmental photograph using architecture, light, and atmosphere.",
-        "category": "Environmental"
+        "src": "images/campaign/0-4.webp",
+        "alt": "Beauty campaign concept photograph with polished product-focused styling.",
+        "category": "Brand Content",
+        "link": "gallery.html?service=campaign"
       },
       {
         "src": "images/fashion/0-5.webp",
         "alt": "Editorial portrait photograph emphasizing styling, texture, and controlled light.",
-        "category": "Commercial Portrait"
+        "category": "Commercial Portrait",
+        "link": "gallery.html?service=fashion"
       },
       {
         "src": "images/Portraits/0-11.webp",
         "alt": "Portrait photograph with intentional composition and controlled lighting.",
-        "category": "Portrait"
+        "category": "Portrait",
+        "link": "gallery.html?service=portrait"
+      },
+      {
+        "src": "images/environmental/0-2.webp",
+        "alt": "Environmental photograph using architecture, light, and atmosphere.",
+        "category": "Environmental",
+        "link": "gallery.html?service=environmental"
       }
     ],
     "copyright": {

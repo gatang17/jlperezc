@@ -495,7 +495,7 @@ body.lightbox-open {
   background: #141414;
   color: #fff;
   overflow: hidden;
-  cursor: zoom-in;
+  cursor: pointer;
   text-align: left;
 }
 
@@ -574,9 +574,6 @@ body.lightbox-open {
   opacity: 0.88;
 }
 
-.projects-all-link {
-  margin: clamp(28px, 4vw, 44px) 0 0;
-}
 
 .project-hero {
   width: 100%;

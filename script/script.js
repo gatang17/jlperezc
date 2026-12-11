@@ -148,12 +148,11 @@ function initSelectedWork(data) {
   grid.innerHTML = "";
 
   items.forEach((item, index) => {
-    const button = document.createElement("button");
-    button.type = "button";
+    // Each image opens its category gallery instead of the lightbox.
+    const button = document.createElement("a");
     button.className = "selected-work-item";
-    button.dataset.lightboxSrc = item.src;
-    button.dataset.lightboxGroup = "selected-work";
-    button.setAttribute("aria-label", `Open ${item.category || "selected work"} image`);
+    button.href = item.link || "gallery.html?service=photography";
+    button.setAttribute("aria-label", `View ${item.category || "selected"} work`);
 
     const img = document.createElement("img");
     img.src = item.src;
