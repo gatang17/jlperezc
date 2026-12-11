@@ -676,8 +676,8 @@ function initLightbox() {
       const img = image.getBoundingClientRect();
       const box = overlay.getBoundingClientRect();
       award.style.left = `${img.left - box.left + img.width / 2}px`;
-      award.style.top = `${img.bottom - box.top - award.offsetHeight - 12}px`;
-      award.style.maxWidth = `${Math.max(img.width - 24, 160)}px`;
+      award.style.width = `${img.width}px`;
+      award.style.top = `${img.bottom - box.top - award.offsetHeight}px`;
     };
     if (image.complete && image.naturalWidth) place();
     else image.addEventListener("load", place, { once: true });

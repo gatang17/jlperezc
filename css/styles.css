@@ -1805,10 +1805,10 @@ body.lightbox-open {
   position: absolute;
   transform: translateX(-50%);
   z-index: 10;
-  width: max-content;
+  box-sizing: border-box;
   margin: 0;
-  padding: 0.3rem 0.7rem;
-  background: rgba(0, 0, 0, 0.35);
+  padding: 0.55rem 1rem;
+  background: rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(4px);
   color: #e2b866;
   font-size: 0.7rem;
